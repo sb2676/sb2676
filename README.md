@@ -7,10 +7,10 @@ little portfolio i'm building, slowly but surely:
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java, Python, JavaScript, HTML, CSS 
+**Languages:** Java, Python, JavaScript, HTML, CSS, PHP 
 **Frameworks & Tools:** React, Node.js, .NET  
-**Databases:** MySQL  
-**Other:** GitLab
+**Databases:** MySQL, MongoDB
+**Other:** GitLab, GitHub, AI
 
 ---
 
