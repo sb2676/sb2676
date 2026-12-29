@@ -43,6 +43,7 @@ A Java application for managing flowers, bouquets, customers, and orders through
 ### [Whimkin Village Editor](https://github.com/sb2676/whimkin) — Java, JavaFX, MongoDB, Redis, Docker
 
 Whimkin is a JavaFX database-driven village editor for original forest spirits. The application allows users to create and manage multiple groves, customize creatures, place objects on a grid, assign Whimkins to houses, and search or filter village data. MongoDB stores authoritative records, while Redis manages grid occupancy, caching, and last-placement undo functionality. The project also includes validation, recovery logic, aggregation queries, indexes, seeded data, and Docker-based database services.
+
 ---
 
 ## 📬 Contact Me
